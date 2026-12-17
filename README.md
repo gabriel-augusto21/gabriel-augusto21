@@ -1,6 +1,6 @@
 ## Olá! Eu sou o Gabriel 👋
 
-Curso **Engenharia de Computação no IFMG – Campus Bambuí**. Já desenvolvi sistemas web e desktop e avaliei modelos de visão computacional. Agora estou aprendendo a criar aplicativos com **Flutter e Dart**.
+Curso **Engenharia de Computação no IFMG – Campus Bambuí**. Desenvolvo sistemas web e desktop e uso **Flutter e Dart** para criar aplicativos móveis. Na área de **visão computacional**, implementei e avaliei modelos para analisar imagens de microscopia.
 
 ## Tecnologias que já utilizei
 
@@ -16,19 +16,16 @@ Curso **Engenharia de Computação no IFMG – Campus Bambuí**. Já desenvolvi 
 
 - **Linguagens** — Python, Java, JavaScript, C e C++
 - **Frontend** — HTML, CSS e Bootstrap
+- **Desenvolvimento mobile** — Flutter e Dart
 - **Backend** — Django, Node.js e Express
 - **Banco de dados** — PostgreSQL e SQLite
 - **Inteligência artificial** — Machine learning, deep learning e visão computacional
 - **Ferramentas** — Git, GitHub e Linux
 
-## Em aprendizado
-
-**Desenvolvimento mobile** — Flutter e Dart.
-
 ## O que já desenvolvi
 
 - **Desenvolvimento web** — Implementei em Python e Django o cálculo de nutrientes de dietas para animais. O sistema mostra a contribuição de cada alimento e compara os totais com as necessidades do animal.
-- **Visão computacional** — Avaliei modelos de detecção e classificação de ovos de helmintos em imagens de microscopia com RT-DETR e Vision Transformer (ViT).
+- **Visão computacional** — Implementei e avaliei o **RT-DETR** para detectar e classificar ovos de helmintos em imagens de microscopia e o **Vision Transformer (ViT)** para classificar imagens recortadas de cada ovo.
 - **Aplicações desktop e redes** — Criei interfaces gráficas com Java e Swing e desenvolvi simuladores de redes baseados no modelo TCP/IP.
 
 ## 📊 GitHub Stats
@@ -46,4 +43,3 @@ Curso **Engenharia de Computação no IFMG – Campus Bambuí**. Já desenvolvi 
   <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
   <a href="mailto:gomides.augustog@gmail.com">
   <img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-</div>
