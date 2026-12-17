@@ -1,14 +1,14 @@
 ## Olá! Eu sou o Gabriel 👋
 
-Curso **Engenharia de Computação no IFMG – Campus Bambuí** e sou bolsista de pesquisa no **ParasiScan**, onde estudo aplicações de visão computacional na microscopia.
+Tenho experiência com **Python, Java e JavaScript** em aplicações web e desktop. Também estudo **visão computacional** no curso de Engenharia de Computação do IFMG – Campus Bambuí.
 
-## Projetos e pesquisa
+## O que já desenvolvi
 
-- **ParasiScan** — Como bolsista de pesquisa, estudo a detecção e a classificação de ovos de helmintos em imagens de microscopia. Avalio o RT-DETR para localizar e classificar os ovos e o Vision Transformer (ViT) para classificar imagens recortadas.
-- **Sistema de dietas para animais** — Em um projeto de extensão, desenvolvi funcionalidades do backend em Django para calcular a contribuição nutricional de cada alimento e comparar os totais da dieta com as necessidades do animal.
-- **Projetos acadêmicos** — Desenvolvi aplicações desktop com Java e Swing, criei simuladores de redes baseados no modelo TCP/IP e implementei algoritmos e estruturas de dados.
+- **Desenvolvimento web** — Implementei em Python e Django o cálculo de nutrientes de dietas para animais. O sistema mostra a contribuição de cada alimento e compara os totais com as necessidades do animal.
+- **Visão computacional** — Avaliei modelos de detecção e classificação de ovos de helmintos em imagens de microscopia com RT-DETR e Vision Transformer (ViT).
+- **Aplicações desktop e redes** — Criei interfaces gráficas com Java e Swing e desenvolvi simuladores de redes baseados no modelo TCP/IP.
 
-## 🚀 Tecnologias que utilizo
+## 🚀 Tecnologias que já utilizei
 
 <div style="display: inline_block"><br>
   <img align="center" alt="Gabriel-Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
