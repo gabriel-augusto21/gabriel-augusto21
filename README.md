@@ -1,6 +1,6 @@
 ## Olá! Eu sou o Gabriel 👋
 
-Curso **Engenharia de Computação no IFMG – Campus Bambuí**. Trabalho com desenvolvimento backend em Python e Django e pesquiso aplicações de visão computacional na microscopia.
+Curso **Engenharia de Computação no IFMG – Campus Bambuí** e sou bolsista de pesquisa no **ParasiScan**, onde estudo aplicações de visão computacional na microscopia.
 
 ## Projetos e pesquisa
 
