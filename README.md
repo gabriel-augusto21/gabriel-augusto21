@@ -1,9 +1,12 @@
 ## Olá! Eu sou o Gabriel 👋
-🎓 Estudante de Computação interessado em desenvolvimento de software, principalmente **Backend e Engenharia de Software**.
 
-Participei de um **projeto de extensão atuando como desenvolvedor backend com Django**, trabalhando com desenvolvimento de APIs, lógica de negócio e integração com banco de dados.
+Curso **Engenharia de Computação no IFMG – Campus Bambuí**. Trabalho com desenvolvimento backend em Python e Django e pesquiso aplicações de visão computacional na microscopia.
 
-Tenho experiência com **Python, Django, Java e JavaScript**, além de desenvolvimento de sistemas web e desktop em projetos acadêmicos. Estou sempre buscando aprender mais e evoluir através de **projetos práticos e estudos contínuos**.
+## Projetos e pesquisa
+
+- **ParasiScan** — Como bolsista de pesquisa, estudo a detecção e a classificação de ovos de helmintos em imagens de microscopia. Avalio o RT-DETR para localizar e classificar os ovos e o Vision Transformer (ViT) para classificar imagens recortadas.
+- **Sistema de dietas para animais** — Em um projeto de extensão, desenvolvi funcionalidades do backend em Django para calcular a contribuição nutricional de cada alimento e comparar os totais da dieta com as necessidades do animal.
+- **Projetos acadêmicos** — Desenvolvi aplicações desktop com Java e Swing, criei simuladores de redes baseados no modelo TCP/IP e implementei algoritmos e estruturas de dados.
 
 ## 🚀 Tecnologias que utilizo
 
